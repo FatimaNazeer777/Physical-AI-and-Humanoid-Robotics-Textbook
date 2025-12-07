@@ -1,0 +1,20 @@
+<svg width="150" height="200" viewBox="0 0 150 200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="150" height="200" rx="5" fill="#f093fb"/>
+  <rect x="10" y="10" width="130" height="180" rx="3" fill="white"/>
+  <!-- Chapter title -->
+  <text x="75" y="40" text-anchor="middle" font-family="Arial" font-size="12" fill="#333" font-weight="bold">Chapter 3</text>
+  <text x="75" y="55" text-anchor="middle" font-family="Arial" font-size="9" fill="#666">Control Systems</text>
+  <!-- Decorative elements -->
+  <circle cx="75" cy="100" r="20" fill="#667eea" opacity="0.3"/>
+  <rect x="50" y="130" width="50" height="5" rx="2" fill="#f093fb" opacity="0.3"/>
+  <rect x="50" y="140" width="40" height="5" rx="2" fill="#f093fb" opacity="0.3"/>
+  <rect x="50" y="150" width="45" height="5" rx="2" fill="#f093fb" opacity="0.3"/>
+  <!-- Control icon -->
+  <circle cx="75" cy="75" r="15" stroke="#764ba2" stroke-width="2" fill="none"/>
+  <path d="M70 70 Q75 65 80 70 T90 75 T100 80 T110 85" stroke="#764ba2" stroke-width="2" fill="none"/>
+  <circle cx="70" cy="70" r="3" fill="#764ba2"/>
+  <circle cx="80" cy="70" r="2.5" fill="#764ba2"/>
+  <circle cx="90" cy="75" r="2.5" fill="#764ba2"/>
+  <circle cx="100" cy="80" r="2.5" fill="#764ba2"/>
+  <circle cx="110" cy="85" r="2.5" fill="#764ba2"/>
+</svg>

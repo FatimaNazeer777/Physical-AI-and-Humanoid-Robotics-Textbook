@@ -1,0 +1,19 @@
+<svg width="150" height="200" viewBox="0 0 150 200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="150" height="200" rx="5" fill="#f093fb"/>
+  <rect x="10" y="10" width="130" height="180" rx="3" fill="white"/>
+  <!-- Chapter title -->
+  <text x="75" y="40" text-anchor="middle" font-family="Arial" font-size="12" fill="#333" font-weight="bold">Chapter 5</text>
+  <text x="75" y="55" text-anchor="middle" font-family="Arial" font-size="9" fill="#666">Ethics and Future</text>
+  <!-- Decorative elements -->
+  <circle cx="75" cy="100" r="20" fill="#667eea" opacity="0.3"/>
+  <rect x="50" y="130" width="50" height="5" rx="2" fill="#f093fb" opacity="0.3"/>
+  <rect x="50" y="140" width="40" height="5" rx="2" fill="#f093fb" opacity="0.3"/>
+  <rect x="50" y="150" width="45" height="5" rx="2" fill="#f093fb" opacity="0.3"/>
+  <!-- Ethics/future icon -->
+  <circle cx="75" cy="75" r="15" stroke="#764ba2" stroke-width="2" fill="none"/>
+  <path d="M75 60 L75 90" stroke="#764ba2" stroke-width="2"/>
+  <path d="M65 70 L85 70" stroke="#764ba2" stroke-width="2"/>
+  <circle cx="75" cy="60" r="3" fill="#764ba2"/>
+  <!-- Future symbol -->
+  <path d="M60 100 L90 100 L85 105 L90 110 L60 110 L65 105 Z" fill="#764ba2" opacity="0.7"/>
+</svg>

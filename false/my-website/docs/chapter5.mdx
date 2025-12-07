@@ -1,0 +1,77 @@
+---
+sidebar_position: 5
+sidebar_label: "Chapter 5: Artificial Intelligence"
+---
+
+import Mermaid from "@site/src/components/Mermaid";
+import Quiz from "@site/src/components/Quiz";
+
+# Chapter 5: Artificial Intelligence
+
+This chapter delves into the artificial intelligence aspects of humanoid robotics, enabling them to learn, reason, and interact intelligently.
+
+## 5.1 Machine Learning for Robotics
+
+Machine learning algorithms allow robots to learn from data and experience, adapting to new situations.
+
+### Key Areas:
+
+*   **Reinforcement Learning**: Robots learn optimal actions through trial and error, maximizing a reward signal.
+*   **Deep Learning**: Using neural networks for complex tasks like image recognition and control policies.
+*   **Imitation Learning**: Learning tasks by observing human demonstrations.
+
+## 5.2 Pathfinding and Navigation
+
+AI algorithms are essential for robots to plan collision-free paths and navigate complex environments.
+
+### Algorithms:
+
+*   **A* (A-star) Algorithm**: A popular graph traversal and path search algorithm.
+*   **RRT (Rapidly-exploring Random Tree)**: Efficiently explores high-dimensional spaces for motion planning.
+
+## 5.3 Natural Language Processing (NLP)
+
+Enabling robots to understand and generate human language for natural communication.
+
+### Components:
+
+*   **Speech Recognition**: Converting spoken language to text.
+*   **Natural Language Understanding (NLU)**: Extracting meaning and intent from text.
+*   **Natural Language Generation (NLG)**: Generating human-like text responses.
+
+## 5.4 Decision-Making and Planning
+
+AI is crucial for higher-level decision-making, allowing robots to set goals, plan sequences of actions, and adapt to unforeseen circumstances.
+
+```mermaid
+graph TD
+    A[Perception] --> B{Decision Making}
+    B -- Action Plan --> C[Motion Control]
+    C --> D[Execution]
+    D --> A
+```
+
+<Mermaid chart={`
+graph TD
+    A[Perception] --> B{Decision Making}
+    B -- Action Plan --> C[Motion Control]
+    C --> D[Execution]
+    D --> A
+`}/>
+
+### Quick Quiz
+
+<Quiz quizData={[
+  {
+    question: 'Which machine learning paradigm involves learning through trial and error with reward signals?',
+    options: ['Deep Learning', 'Imitation Learning', 'Reinforcement Learning'],
+    correctAnswer: 'Reinforcement Learning',
+  },
+  {
+    question: 'What does NLU stand for in the context of robotics?',
+    options: ['Natural Language Usage', 'Natural Language Understanding', 'Neural Linguistic Unification'],
+    correctAnswer: 'Natural Language Understanding',
+  },
+]} />
+
+This concludes Chapter 5. In the next chapter, we will focus on human-robot interaction.

@@ -1,0 +1,76 @@
+---
+sidebar_position: 3
+sidebar_label: "Chapter 3: Control Systems"
+---
+
+import Mermaid from "@site/src/components/Mermaid";
+import Quiz from "@site/src/components/Quiz";
+
+# Chapter 3: Control Systems
+
+This chapter covers the control systems used in humanoid robots, focusing on how they achieve stable and precise movements.
+
+## 3.1 Basic Control Theory
+
+Control theory provides the foundation for designing systems that regulate robot behavior. PID controllers are a common approach.
+
+### PID Controller:
+
+*   **Proportional (P)**: Corrects error based on its current value.
+*   **Integral (I)**: Corrects error based on the accumulation of past errors.
+*   **Derivative (D)**: Corrects error based on the rate of change of the error.
+
+## 3.2 Joint-Level Control
+
+Controlling individual joints to achieve desired angles and torques.
+
+### Methods:
+
+*   **Position Control**: Directly commands joint positions.
+*   **Torque Control**: Directly commands joint torques, allowing for more compliant interaction.
+
+## 3.3 Whole-Body Control
+
+Coordinating multiple joints and limbs to achieve complex tasks while maintaining balance and stability.
+
+### Approaches:
+
+*   **Operational Space Control**: Controls the end-effector directly in Cartesian space.
+*   **Model Predictive Control (MPC)**: Uses a model of the robot to predict future states and optimize control inputs.
+
+## 3.4 Motion Planning
+
+Generating trajectories for the robot to follow, avoiding obstacles and respecting kinematic/dynamic constraints.
+
+```mermaid
+graph LR
+    A[Desired Trajectory] --> B{Controller}
+    B -- Command --> C[Robot Joints]
+    C -- Actual Position --> D[Sensors]
+    D -- Feedback --> B
+```
+
+<Mermaid chart={`
+graph LR
+    A[Desired Trajectory] --> B{Controller}
+    B -- Command --> C[Robot Joints]
+    C -- Actual Position --> D[Sensors]
+    D -- Feedback --> B
+`}/>
+
+### Quick Quiz
+
+<Quiz quizData={[
+  {
+    question: 'Which component of a PID controller addresses past errors?',
+    options: ['Proportional', 'Integral', 'Derivative'],
+    correctAnswer: 'Integral',
+  },
+  {
+    question: 'What does whole-body control primarily aim to achieve?',
+    options: ['Individual joint movement', 'Balance and stability', 'Collision detection'],
+    correctAnswer: 'Balance and stability',
+  },
+]} />
+
+This concludes Chapter 3. In the next chapter, we will discuss perception and sensing in humanoid robots.

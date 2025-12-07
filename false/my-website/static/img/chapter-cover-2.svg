@@ -1,0 +1,19 @@
+<svg width="150" height="200" viewBox="0 0 150 200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="150" height="200" rx="5" fill="#667eea"/>
+  <rect x="10" y="10" width="130" height="180" rx="3" fill="white"/>
+  <!-- Chapter title -->
+  <text x="75" y="40" text-anchor="middle" font-family="Arial" font-size="12" fill="#333" font-weight="bold">Chapter 2</text>
+  <text x="75" y="55" text-anchor="middle" font-family="Arial" font-size="9" fill="#666">Mechanical Design</text>
+  <!-- Decorative elements -->
+  <circle cx="75" cy="100" r="20" fill="#f093fb" opacity="0.3"/>
+  <rect x="50" y="130" width="50" height="5" rx="2" fill="#667eea" opacity="0.3"/>
+  <rect x="50" y="140" width="40" height="5" rx="2" fill="#667eea" opacity="0.3"/>
+  <rect x="50" y="150" width="45" height="5" rx="2" fill="#667eea" opacity="0.3"/>
+  <!-- Gear icon -->
+  <circle cx="75" cy="75" r="15" stroke="#764ba2" stroke-width="2" fill="none"/>
+  <path d="M71 55 L79 55 L79 60 L71 60 Z" fill="#764ba2" transform="rotate(0 75 55)"/>
+  <path d="M100 71 L105 71 L105 79 L100 79 Z" fill="#764ba2" transform="rotate(45 102.5 75)"/>
+  <path d="M71 95 L79 95 L79 100 L71 100 Z" fill="#764ba2" transform="rotate(90 75 97.5)"/>
+  <path d="M45 71 L50 71 L50 79 L45 79 Z" fill="#764ba2" transform="rotate(-45 47.5 75)"/>
+  <circle cx="75" cy="75" r="5" fill="#764ba2"/>
+</svg>

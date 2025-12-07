@@ -1,0 +1,124 @@
+openapi: 3.0.0
+info:
+  title: RAG Chatbot API
+  version: 1.0.0
+  description: API for ingesting a textbook and answering questions based on its content.
+
+paths:
+  /embed-document:
+    post:
+      summary: Upload and process the textbook
+      description: Accepts a plain text file, chunks it, generates embeddings, and stores them in the vector database.
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              properties:
+                file:
+                  type: string
+                  format: binary
+                  description: The .txt textbook file to be processed.
+      responses:
+        '200':
+          description: Document successfully processed.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message:
+                    type: string
+                    example: "Document 'textbook.txt' processed successfully. 150 chunks were created and stored."
+        '400':
+          description: Bad request (e.g., no file, wrong file type).
+
+  /ask:
+    post:
+      summary: Ask a question to the entire textbook
+      description: Receives a question and returns a source-referenced answer based on the full content of the ingested textbook.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/AskRequest'
+      responses:
+        '200':
+          description: Successful response with an answer.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AnswerResponse'
+        '400':
+          description: Bad request (e.g., no question provided).
+
+  /ask-selected:
+    post:
+      summary: Ask a question to a selected piece of text
+      description: Receives a question and a block of text, returning a source-referenced answer based only on the provided text.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/AskSelectedRequest'
+      responses:
+        '200':
+          description: Successful response with an answer.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AnswerResponse'
+        '400':
+          description: Bad request (e.g., no question or text provided).
+
+components:
+  schemas:
+    AskRequest:
+      type: object
+      properties:
+        question:
+          type: string
+          description: The user's question.
+          example: "What is the primary function of a kinematic chain?"
+      required:
+        - question
+
+    AskSelectedRequest:
+      type: object
+      properties:
+        question:
+          type: string
+          description: The user's question.
+          example: "What does 'ZMP' stand for?"
+        selected_text:
+          type: string
+          description: The block of text to search within.
+          example: "The Zero Moment Point (ZMP) is a key concept in bipedal locomotion..."
+      required:
+        - question
+        - selected_text
+
+    Source:
+      type: object
+      properties:
+        text:
+          type: string
+          description: The text of the source chunk used for the answer.
+        location:
+          type: string
+          description: Information about where the chunk came from.
+          example: "From document: textbook.txt, chunk #42"
+
+    AnswerResponse:
+      type: object
+      properties:
+        answer:
+          type: string
+          description: The generated answer.
+        sources:
+          type: array
+          items:
+            $ref: '#/components/schemas/Source'

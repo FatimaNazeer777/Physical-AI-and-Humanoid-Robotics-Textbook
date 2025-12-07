@@ -1,0 +1,43 @@
+import type {ReactNode} from 'react';
+import Link from '@docusaurus/Link';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+import Layout from '@theme/Layout';
+import HomepageFeatures from '@site/src/components/HomepageFeatures';
+import Heading from '@theme/Heading';
+
+import styles from './modern-home.module.css';
+
+function HomepageHeader() {
+  const {siteConfig} = useDocusaurusContext();
+  return (
+    <header className={styles.heroBanner}>
+      <div className={styles.container}>
+        <Heading as="h1" className={`${styles.heroTitle} ${styles.fadeInUp}`}>
+          {siteConfig.title}
+        </Heading>
+        <p className={`${styles.heroSubtitle} ${styles.fadeInUp}`}>{siteConfig.tagline}</p>
+        <div className={styles.buttonsContainer}>
+          <Link
+            className={styles.buttonPrimary}
+            to="/docs/intro">
+            Docusaurus Tutorial - 5min ⏱️
+          </Link>
+        </div>
+      </div>
+    </header>
+  );
+}
+
+export default function Home(): ReactNode {
+  const {siteConfig} = useDocusaurusContext();
+  return (
+    <Layout
+      title={`Hello from ${siteConfig.title}`}
+      description="Description will go into a meta tag in <head />">
+      <HomepageHeader />
+      <main className={styles.mainContent}>
+        <HomepageFeatures />
+      </main>
+    </Layout>
+  );
+}

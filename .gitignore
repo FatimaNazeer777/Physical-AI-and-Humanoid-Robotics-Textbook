@@ -1,0 +1,25 @@
+# Node.js
+node_modules/
+*.log
+.env*
+
+# Docusaurus
+.docusaurus/
+build/
+.cache/
+
+# IDEs
+.vscode/
+.idea/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+*.egg-info/

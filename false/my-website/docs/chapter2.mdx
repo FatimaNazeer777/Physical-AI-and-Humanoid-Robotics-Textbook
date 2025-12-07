@@ -1,0 +1,92 @@
+---
+sidebar_position: 2
+sidebar_label: "Chapter 2: Mechanical Design"
+---
+
+import Mermaid from "@site/src/components/Mermaid";
+import Quiz from "@site/src/components/Quiz";
+
+# Chapter 2: Mechanical Design
+
+This chapter focuses on the mechanical design principles essential for building humanoid robots.
+
+## 2.1 Kinematics and Dynamics
+
+Understanding the movement and forces involved in robot design is crucial. Kinematics describes the motion of robots without considering the forces that cause them, while dynamics deals with the relationship between forces and motion.
+
+### Key Concepts:
+
+*   **Forward Kinematics**: Calculating the position and orientation of the end-effector given the joint angles.
+*   **Inverse Kinematics**: Calculating the joint angles required to achieve a desired end-effector position and orientation.
+*   **Jacobian Matrix**: Relates joint velocities to end-effector velocities.
+
+## 2.2 Actuators and Sensors
+
+Selection of appropriate motors, gears, and feedback sensors is vital for precise and efficient robot movement.
+
+### Actuators:
+
+*   **DC Motors**: Common for their simplicity and cost-effectiveness.
+*   **Servo Motors**: Provide precise control over angular position.
+*   **Pneumatic/Hydraulic Actuators**: Offer high power-to-weight ratios for heavy-duty applications.
+
+### Sensors:
+
+*   **Encoders**: Measure joint angles and velocities.
+*   **Force/Torque Sensors**: Detect interaction forces with the environment.
+*   **IMUs (Inertial Measurement Units)**: Provide orientation and acceleration data.
+
+## 2.3 Materials and Fabrication
+
+Choosing the right materials for strength, weight, and durability, along with appropriate fabrication techniques, is essential for a robust humanoid design.
+
+### Common Materials:
+
+*   **Aluminum Alloys**: Lightweight and strong, often used for structural components.
+*   **Carbon Fiber**: High strength-to-weight ratio, ideal for limbs.
+*   **Plastics (e.g., ABS, PLA)**: Used for prototyping and non-structural parts.
+
+### Fabrication Techniques:
+
+*   **CNC Machining**: For high-precision metal parts.
+*   **3D Printing**: For rapid prototyping and complex geometries.
+*   **Welding/Bonding**: For assembling structural components.
+
+## 2.4 Human-Robot Interaction Design
+
+Designing for safe and intuitive physical interaction is paramount for humanoid robots operating in human environments.
+
+```mermaid
+graph TD
+    A[User Command] --> B{Robot Controller}
+    B -- Joint Trajectory --> C[Actuators]
+    C --> D[Robot Movement]
+    D --> E[Sensors Feedback]
+    E --> B
+```
+
+<Mermaid chart={`
+graph TD
+    A[User Command] --> B{Robot Controller}
+    B -- Joint Trajectory --> C[Actuators]
+    C --> D[Robot Movement]
+    D --> E[Sensors Feedback]
+    E --> B
+`}/>
+
+### Quick Quiz
+
+<Quiz quizData={[
+  {
+    question: 'Which of the following describes the motion of robots without considering the forces?',
+    options: ['Dynamics', 'Kinematics', 'Actuation'],
+    correctAnswer: 'Kinematics',
+  },
+  {
+    question: 'Which sensor is commonly used to measure joint angles and velocities?',
+    options: ['Force/Torque Sensor', 'IMU', 'Encoder'],
+    correctAnswer: 'Encoder',
+  },
+]} />
+
+This concludes Chapter 2. In the next chapter, we will explore control systems for humanoid robots.
